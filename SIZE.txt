@@ -2,6 +2,6 @@ set                   files    svg bytes    tvg bytes    ratio
 feather                 287       108761        18570    5.86x
 heroicons/outline       324       207024        39944    5.18x
 heroicons/solid         324       359427        63008    5.70x
-lucide                 1591       621779       143275    4.34x
+lucide                 2319       935674       222403    4.21x
 entypo                  411       421885        83812    5.03x
-total                  2937      1718876       348609    4.93x
+total                  3665      2032771       427737    4.75x
